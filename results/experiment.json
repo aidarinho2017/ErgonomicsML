@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "best_model": "logistic_regression",
+    "artifact": "best_model.joblib",
+    "feature_names": [
+      "left_knee_mean",
+      "left_knee_std",
+      "left_knee_min",
+      "left_knee_max",
+      "left_knee_range",
+      "left_knee_velocity",
+      "right_knee_mean",
+      "right_knee_std",
+      "right_knee_min",
+      "right_knee_max",
+      "right_knee_range",
+      "right_knee_velocity",
+      "left_hip_mean",
+      "left_hip_std",
+      "left_hip_min",
+      "left_hip_max",
+      "left_hip_range",
+      "left_hip_velocity",
+      "right_hip_mean",
+      "right_hip_std",
+      "right_hip_min",
+      "right_hip_max",
+      "right_hip_range",
+      "right_hip_velocity",
+      "left_elbow_mean",
+      "left_elbow_std",
+      "left_elbow_min",
+      "left_elbow_max",
+      "left_elbow_range",
+      "left_elbow_velocity",
+      "right_elbow_mean",
+      "right_elbow_std",
+      "right_elbow_min",
+      "right_elbow_max",
+      "right_elbow_range",
+      "right_elbow_velocity",
+      "left_torso_mean",
+      "left_torso_std",
+      "left_torso_min",
+      "left_torso_max",
+      "left_torso_range",
+      "left_torso_velocity",
+      "right_torso_mean",
+      "right_torso_std",
+      "right_torso_min",
+      "right_torso_max",
+      "right_torso_range",
+      "right_torso_velocity"
+    ],
+    "decision_threshold": 0.5,
+    "uncertainty_threshold": 0.7,
+    "seed": 42,
+    "dataset_rows": 108,
+    "participants": 12,
+    "split_participants": {
+      "train": [
+        "c",
+        "d",
+        "dn",
+        "jv",
+        "md",
+        "vp"
+      ],
+      "validation": [
+        "b",
+        "mp",
+        "pz"
+      ],
+      "test": [
+        "a",
+        "rd",
+        "ss"
+      ]
+    }
+  },
+  "metrics": [
+    {
+      "model": "random_forest",
+      "split": "validation",
+      "accuracy": 0.2903225806451613,
+      "precision": 0.27586206896551724,
+      "recall": 0.8888888888888888,
+      "f1": 0.42105263157894735
+    },
+    {
+      "model": "logistic_regression",
+      "split": "validation",
+      "accuracy": 0.3548387096774194,
+      "precision": 0.3103448275862069,
+      "recall": 1.0,
+      "f1": 0.47368421052631576
+    },
+    {
+      "model": "pytorch_mlp",
+      "split": "validation",
+      "accuracy": 0.3225806451612903,
+      "precision": 0.2692307692307692,
+      "recall": 0.7777777777777778,
+      "f1": 0.4
+    },
+    {
+      "model": "logistic_regression",
+      "split": "held_out_test",
+      "accuracy": 0.7692307692307693,
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "f1": 0.8
+    }
+  ]
+}

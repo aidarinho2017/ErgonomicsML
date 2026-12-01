@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/raw/safelift/*.zip
+data/raw/safelift/videos/
+.ipynb_checkpoints/
+.pytest_cache/
