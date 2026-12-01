@@ -1,0 +1,33 @@
+name: Feature request
+description: Propose a focused improvement to ErgoGuard
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user or research problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest useful solution.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and tradeoffs
+      description: Include evaluation plans, dataset implications, or alternatives where relevant.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This keeps inference local and does not add an external AI API.
+          required: true
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
